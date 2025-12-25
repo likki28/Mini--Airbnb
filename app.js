@@ -6,6 +6,7 @@ const flash = require('connect-flash');
 const passport=require("passport");
 const localStrategy=require("passport-local");
 const User=require("./models/user.js");
+const bcrypt = require('bcrypt');
 
 const methodOverride = require("method-override");
 const path = require("path");
